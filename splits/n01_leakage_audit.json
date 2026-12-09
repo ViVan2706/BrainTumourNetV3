@@ -1,0 +1,23 @@
+{
+  "mat_keys_found": [
+    "image",
+    "label",
+    "tumorMask",
+    "view"
+  ],
+  "explicit_patient_id_found": false,
+  "phash_thresh": 10,
+  "emb_cos_thresh": 0.95,
+  "emb_imagenet_weights": true,
+  "orig_train_pool": 6314,
+  "orig_test": 1306,
+  "orig_test_flagged_phash": 35,
+  "orig_test_flagged_cos": 208,
+  "orig_test_confirmed_near_dup": 35,
+  "orig_val_confirmed_near_dup": 4,
+  "orig_test_dedup_count": 1271,
+  "n_pseudo_patients": 7568,
+  "max_group_size": 3,
+  "mean_group_size": 1.0068710359408033,
+  "cross_class_edges_ignored": 0
+}

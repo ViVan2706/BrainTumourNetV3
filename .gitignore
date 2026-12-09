@@ -1,0 +1,19 @@
+# Python caches & editors
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.vscode/
+
+# Raw datasets & large transient artifacts
+data/
+BriscMat/
+*.mat
+*.npz
+*_latest.pth
+*_DONE.flag
+runs/
+
+# OS files
+.DS_Store
+Thumbs.db
