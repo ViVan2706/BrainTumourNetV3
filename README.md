@@ -143,7 +143,7 @@ python -m src.baselines --data-dir /path/to/BriscMat --arch UNetPlusPlus --encod
 
 ## 4. Citation / DOI
 
-- **Code & Weights DOI (Zenodo):** `<Add Zenodo DOI after tagging GitHub release>`
+- **Code & Weights DOI (Zenodo):** https://doi.org/10.5281/zenodo.25010505
 - **BRISCMAT Dataset:** https://www.kaggle.com/datasets/vivanrv/briscmat-brain-tumour-mri-dataset-2026https://www.kaggle.com/datasets/ezzzio/random-images
 - **BRISC Paper (*Scientific Data*):** https://www.nature.com/articles/s41597-026-06753-y (`10.1038/s41597-026-06753-y`)
 - **Non-MRI Images Dataset:** https://www.kaggle.com/datasets/ezzzio/random-images
